@@ -1,7 +1,8 @@
 '''
-write a python program to multiplication  two numbers
+write a python program to check a whether a student pass or fail
 '''
-num1= int(input("enter your first number"))
-num2= int(input("enter your second number"))
-z =num1*num2
-print(z)
+marks= int(input("enter your marks"))
+if marks>33:
+   print("pass")
+else:
+    print("fail")

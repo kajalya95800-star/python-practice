@@ -1,7 +1,8 @@
 '''
-write a python program to print add two numbers
+write a python program to check a number is divisible by 2 and 3
 '''
-num1= int(input("enter your first number"))
-num2= int(input("enter your second number"))
-z =num1+num2
-print(z)
+num= int(input("enter your  num "))
+if num % 3&2==0:
+    print("divisible")
+else:
+    print("not divisible")

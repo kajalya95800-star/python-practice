@@ -1,9 +1,8 @@
 '''
-write a python program to check a number is even or odd
+write a python program to check a characters a vowel or consonant
 '''
-num = int(input("enter your  number:"))
-if num % 2 == 0:
-   print("even num")
-
+ch= input("enter a charecter :")
+if ch in"aeiouAEIOU":
+    print("vowel")
 else:
-   print("odd num")
+    print("consonant")
